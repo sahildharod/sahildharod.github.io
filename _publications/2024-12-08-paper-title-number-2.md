@@ -10,4 +10,4 @@ venue: 'arXiv'
 paperurl: 'http://arxiv.org/abs/2412.08031'
 # citation: 'Your Name, You. (2009). &quot;Paper Title Number 1.&quot; <i>Journal 1</i>. 1(1).'
 ---
-This paper is an extension to the SPCOM 2024 paper with the same title. I've continued the work of my seniors and provided upper and lower bounds to the problem while the SPCOM paper only provided analytical guarantees. Currently, we have submitted the updated version on arXiv.
+This paper extends the SPCOM 2024 work with upper and lower bounds for the constrained best-arm identification problem. The journal version is available on [IEEE Xplore](https://ieeexplore.ieee.org/document/11670483); the [arXiv preprint](https://arxiv.org/abs/2412.08031) remains available.

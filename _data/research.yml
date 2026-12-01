@@ -18,7 +18,8 @@
   venue: IEEE Access
   year: 2026
   description: 'Studies fixed-confidence best-arm identification when every attribute of a grouped arm must satisfy a reward threshold, with sample-complexity bounds and a near-optimal policy.'
-  paper: 'https://arxiv.org/abs/2412.08031'
+  paper: 'https://ieeexplore.ieee.org/document/11670483'
+  preprint: 'https://arxiv.org/abs/2412.08031'
   pdf: '/files/groupedBandits.pdf'
   original: '/publications/2024-12-08-paper-title-number-2/'
 - title: 'WikiDO: A New Benchmark Evaluating Cross-Modal Retrieval for Vision-Language Models'
