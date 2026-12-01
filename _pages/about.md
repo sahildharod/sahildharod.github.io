@@ -25,7 +25,7 @@ Outside of research, I enjoy traveling, playing badminton, solving brain teasers
 
 <ul class="news-list">
   <li><time>2026</time><span>Our paper <em>Beyond Eigenfunctions: Divergence Principal Functions for Representation Learning</em> was accepted at NeurIPS 2026.</span></li>
-  <li><time>2026</time><span>Worked on vision-language foundation models at Mistral AI.</span></li>
+  <li><time>2026</time><span>Interned at Mistral AI, working on vision-language foundation models for document understanding, including <a href="https://mistral.ai/news/ocr-4/">Mistral OCR 4</a>.</span></li>
   <li><time>2025</time><span>Graduated from IIT Bombay and began my MS in Machine Learning at Carnegie Mellon University.</span></li>
   <li><time>Dec 2024</time><span>Presented WikiDO at NeurIPS 2024 in the Datasets and Benchmarks Track.</span></li>
 </ul>
