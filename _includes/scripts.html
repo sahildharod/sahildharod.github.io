@@ -17,7 +17,7 @@
       try {
         localStorage.setItem('theme', isDark ? 'dark' : 'light');
       } catch (error) {
-        // The toggle still works when storage is unavailable.
+        /* Keep the toggle usable when storage is unavailable. */
       }
       setTheme(isDark);
     });
