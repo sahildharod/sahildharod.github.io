@@ -39,3 +39,61 @@
 @import "vendor/font-awesome/brands";
 @import "vendor/magnific-popup/magnific-popup";
 @import "print";
+
+.author__avatar img {
+  border-radius: 0;
+}
+
+.theme-toggle {
+  position: absolute;
+  top: 15px;
+  right: 1em;
+  padding: 0.35em 0.65em;
+  color: inherit;
+  background: transparent;
+  border: 1px solid currentColor;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 0.8em;
+}
+
+.dark-mode {
+  color: #e6e6e6;
+  background-color: #17191c;
+
+  .masthead,
+  .page__footer,
+  .page__content,
+  .archive,
+  .sidebar,
+  .author__urls-wrapper button {
+    color: #e6e6e6;
+    background-color: #17191c;
+  }
+
+  .masthead,
+  .page__footer,
+  .author__avatar img {
+    border-color: #3b4046;
+  }
+
+  a {
+    color: #82b5f7;
+  }
+
+  .masthead a,
+  .author__name a,
+  .author__urls a {
+    color: #e6e6e6;
+  }
+
+  code,
+  pre,
+  table,
+  th,
+  td {
+    color: #e6e6e6;
+    background-color: #24282d;
+    border-color: #3b4046;
+  }
+}
