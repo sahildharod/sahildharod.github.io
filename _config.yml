@@ -21,7 +21,7 @@ repository               : "sahildharod/sahildharod.github.io"
 #               Additional customization can be done by editing /_includes/author-profile.html
 author:
   # Biographic information
-  avatar           : "img.jpeg"
+  avatar           : "profile.webp"
   name             : "Sahil Dharod"
   pronouns         : "he/him"  
   bio              : "B.Tech in EE @ IIT Bombay"
