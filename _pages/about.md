@@ -13,7 +13,7 @@ Hi! I'm Sahil, currently pursuing an MS in Machine Learning at [Carnegie Mellon 
 
 My research interests lie in multimodal foundation models, representation learning, and embodied intelligence. I'm particularly interested in developing models that can understand, reason about, and interact with the physical world.
 
-Most recently, I worked at Mistral AI, where I contributed to the pretraining and post-training of vision-language models for document understanding, including [Mistral OCR 4](https://mistral.ai/news/ocr-4/). My work focused on data curation, evaluation, and reinforcement learning.
+Most recently, I interned at Mistral AI, where I contributed to the pretraining and post-training of vision-language models for document understanding, including [Mistral OCR 4](https://mistral.ai/news/ocr-4/). My work focused on data curation, evaluation, and reinforcement learning.
 
 One of my recent projects at Carnegie Mellon is [Beyond Eigenfunctions: Divergence Principal Functions for Representation Learning](https://openreview.net/forum?id=M4JVbTCh2k), with [Prof. Pradeep Ravikumar](https://csd.cs.cmu.edu/people/faculty/pradeep-ravikumar) and collaborators, accepted at NeurIPS 2026. We study how different statistical divergences shape learned representations beyond the usual eigenfunction view.
 
