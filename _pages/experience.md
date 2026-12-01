@@ -13,7 +13,7 @@ description: Research, industry experience, teaching, and education of Sahil Dha
 <p class="entry-meta">Mistral AI · 2026</p>
 <h3>Machine Learning Intern</h3>
 <ul>
-<li>Contributed to pretraining vision-language models for document understanding and OCR.</li>
+<li>Contributed to pretraining vision-language models for document understanding and OCR, including <a href="https://mistral.ai/news/ocr-4/">Mistral OCR 4</a>.</li>
 <li>Built data curation and VLM-as-a-judge pipelines for training data.</li>
 <li>Monitored training runs and developed evaluations for challenging failure modes.</li>
 <li>Implemented GRPO-based online reinforcement learning for table and mathematical equation recognition.</li>

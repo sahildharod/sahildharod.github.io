@@ -13,9 +13,9 @@ Hi! I'm Sahil, currently pursuing an MS in Machine Learning at Carnegie Mellon U
 
 My research interests lie in multimodal foundation models, representation learning, and embodied intelligence. I'm particularly interested in developing models that can understand, reason about, and interact with the physical world.
 
-Most recently, I worked at Mistral AI, where I contributed to the pretraining and post-training of vision-language models, focusing on document understanding, data curation, evaluation, and reinforcement learning.
+Most recently, I worked at Mistral AI, where I contributed to the pretraining and post-training of vision-language models for document understanding, including [Mistral OCR 4](https://mistral.ai/news/ocr-4/). My work focused on data curation, evaluation, and reinforcement learning.
 
-My previous research spans representation learning, generalization of vision-language models, and sequential decision-making.
+At IIT Bombay, I worked with [Prof. Preethi Jyothi](https://www.cse.iitb.ac.in/~pjyothi/) on vision-language model generalization, [Prof. Sharayu Moharir](https://sites.google.com/view/sharayu-homepage/home) on sequential decision-making and grouped bandits, and [Prof. Ganesh Ramakrishnan](https://www.cse.iitb.ac.in/~ganesh/) on low-resource speech generation. My research also spans representation learning.
 
 Outside of research, I enjoy traveling, playing badminton, solving brain teasers, and watching movies.
 
