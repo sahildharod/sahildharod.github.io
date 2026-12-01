@@ -45,5 +45,5 @@ description: Research, industry experience, teaching, and education of Sahil Dha
 
 ## Education
 
-<article class="experience-entry"><p class="entry-meta">Carnegie Mellon University · 2025–present</p><h3>MS in Machine Learning</h3></article>
-<article class="experience-entry"><p class="entry-meta">Indian Institute of Technology Bombay · 2021–2025</p><h3>B.Tech in Electrical Engineering</h3><p>Minor in Artificial Intelligence and Data Science. GPA: 9.78/10.</p><p class="quiet">Department rank 4 in Electrical Engineering; Institute Academic Prize for third-year performance (2024).</p></article>
+<article class="experience-entry"><p class="entry-meta"><a href="https://www.cmu.edu/">Carnegie Mellon University</a> · 2025–present</p><h3>MS in Machine Learning</h3></article>
+<article class="experience-entry"><p class="entry-meta"><a href="https://www.iitb.ac.in/">Indian Institute of Technology Bombay</a> · 2021–2025</p><h3>B.Tech in Electrical Engineering</h3><p>Minor in Artificial Intelligence and Data Science. GPA: 9.78/10.</p><p class="quiet">Department rank 4 in Electrical Engineering; Institute Academic Prize for third-year performance (2024).</p></article>
