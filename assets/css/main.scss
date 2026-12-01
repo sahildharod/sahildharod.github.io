@@ -44,24 +44,36 @@
   border-radius: 0;
 }
 
+.masthead__inner-wrap {
+  position: relative;
+  padding-right: 7rem;
+}
+
+.masthead .greedy-nav {
+  min-width: 0;
+}
+
 .theme-toggle {
   position: absolute;
-  top: 15px;
+  top: 1em;
   right: 1em;
   padding: 0.35em 0.65em;
-  color: inherit;
+  color: $text-color;
   background: transparent;
   border: 1px solid currentColor;
   border-radius: 4px;
   cursor: pointer;
   font-size: 0.8em;
+  z-index: 11;
 }
 
-.dark-mode {
+.dark-mode body {
   color: #e6e6e6;
   background-color: #17191c;
 
   .masthead,
+  .greedy-nav,
+  .greedy-nav .hidden-links,
   .page__footer,
   .page__content,
   .archive,
@@ -73,8 +85,15 @@
 
   .masthead,
   .page__footer,
-  .author__avatar img {
+  .author__avatar img,
+  .greedy-nav .hidden-links,
+  .page__content h2,
+  .archive__subtitle {
     border-color: #3b4046;
+  }
+
+  .theme-toggle {
+    color: #e6e6e6;
   }
 
   a {
@@ -84,6 +103,29 @@
   .masthead a,
   .author__name a,
   .author__urls a {
+    color: #e6e6e6;
+  }
+
+  .archive__subtitle,
+  .page__meta,
+  .author__bio,
+  .page__footer .fas,
+  .page__footer .fab,
+  .page__footer .far,
+  .page__footer .fal {
+    color: #b8c0c8;
+  }
+
+  .toc,
+  input,
+  textarea,
+  select {
+    color: #e6e6e6;
+    background-color: #24282d;
+    border-color: #3b4046;
+  }
+
+  label {
     color: #e6e6e6;
   }
 

@@ -13,6 +13,13 @@
 
 <script>
   document.documentElement.className = document.documentElement.className.replace(/\bno-js\b/g, '') + ' js ';
+  try {
+    if (localStorage.getItem('theme') !== 'light') {
+      document.documentElement.classList.add('dark-mode');
+    }
+  } catch (error) {
+    document.documentElement.classList.add('dark-mode');
+  }
 </script>
 
 <!-- For all browsers -->
