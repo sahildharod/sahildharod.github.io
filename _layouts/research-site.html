@@ -34,7 +34,7 @@ layout: null
       <p class="location">Pittsburgh, PA, USA</p>
       <ul class="profile-links">
         <li><a href="mailto:{{ site.author.email }}">Email</a></li>
-        {% if site.author.googlescholar %}<li><a href="{{ site.author.googlescholar }}">Google Scholar</a></li>{% endif %}
+        {% if site.author.googlescholar %}<li><a href="{{ site.author.googlescholar | escape }}">Google Scholar</a></li>{% endif %}
         <li><a href="https://github.com/{{ site.author.github }}">GitHub</a></li>
         <li><a href="https://www.linkedin.com/in/{{ site.author.linkedin }}">LinkedIn</a></li>
       </ul>
