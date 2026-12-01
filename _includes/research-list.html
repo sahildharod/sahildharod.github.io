@@ -1,0 +1,10 @@
+{% for item in site.data.research %}
+<article class="research-entry">
+  <p class="entry-meta">{{ item.venue }} · {{ item.year }}</p>
+  <h3>{{ item.title }}</h3>
+  <p class="authors">{% for author in item.authors %}{% if author == 'Sahil Dharod' %}<strong>{{ author }}</strong>{% else %}{{ author }}{% endif %}{% unless forloop.last %}, {% endunless %}{% endfor %}</p>
+  {% if include.full %}<p>{{ item.description }}</p>{% endif %}
+  {% if include.full and item.figure %}<figure class="paper-figure"><img src="{{ item.figure | relative_url }}" alt="{{ item.figure_alt }}" loading="lazy" width="798" height="398"><figcaption>Figure from the published paper.</figcaption></figure>{% endif %}
+  <p class="entry-links"><a href="{{ item.paper }}">Paper</a>{% if item.pdf %}<a href="{{ item.pdf | relative_url }}">Local PDF</a>{% endif %}{% if item.poster %}<a href="{{ item.poster }}">Poster</a>{% endif %}{% if item.dataset %}<a href="{{ item.dataset }}">Dataset</a>{% endif %}</p>
+</article>
+{% endfor %}

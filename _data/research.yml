@@ -1,0 +1,41 @@
+- title: 'Beyond Eigenfunctions: Divergence Principal Functions for Representation Learning'
+  authors:
+    - Ritabrata Ray
+    - Sahil Dharod
+    - Burak Varıcı
+    - Nicholas Matthew Boffi
+    - Pradeep Ravikumar
+  venue: NeurIPS
+  year: 2026
+  description: 'Introduces divergence principal functions to connect the geometry of statistical divergences with representation learning beyond eigenfunction methods.'
+  paper: 'https://openreview.net/forum?id=M4JVbTCh2k'
+- title: 'Constrained Best Arm Identification in Grouped Bandits'
+  authors:
+    - Sahil Dharod
+    - Malyala Preethi Sravani
+    - Sakshi Heda
+    - Sharayu Moharir
+  venue: IEEE Access
+  year: 2026
+  description: 'Studies fixed-confidence best-arm identification when every attribute of a grouped arm must satisfy a reward threshold, with sample-complexity bounds and a near-optimal policy.'
+  paper: 'https://arxiv.org/abs/2412.08031'
+  pdf: '/files/groupedBandits.pdf'
+  original: '/publications/2024-12-08-paper-title-number-2/'
+- title: 'WikiDO: A New Benchmark Evaluating Cross-Modal Retrieval for Vision-Language Models'
+  authors:
+    - Pavan Kalyan Tankala
+    - Piyush Singh Pasi
+    - Sahil Dharod
+    - Azeem Azaz Motiwala
+    - Preethi Jyothi
+    - Aditi Chaudhary
+    - Krishna Srinivasan
+  venue: 'NeurIPS · Datasets and Benchmarks Track'
+  year: 2024
+  description: 'A Wikipedia-based benchmark for testing out-of-distribution generalization in image–text retrieval, with curated in-distribution and out-of-distribution evaluation sets.'
+  paper: 'https://proceedings.neurips.cc/paper_files/paper/2024/file/fe759454e97d56d3aea73a1512364d5f-Paper-Datasets_and_Benchmarks_Track.pdf'
+  poster: 'https://neurips.cc/virtual/2024/poster/97785'
+  dataset: 'https://www.kaggle.com/competitions/wikido24'
+  figure: '/images/wikido-embeddings.webp'
+  figure_alt: 'Image and text embedding plots comparing WikiDO out-of-distribution and training examples.'
+  original: '/publications/2024-10-01-paper-title-number-1/'

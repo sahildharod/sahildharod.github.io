@@ -1,0 +1,48 @@
+---
+layout: null
+---
+<!doctype html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{% if page.title %}{{ page.title | escape }} · {% endif %}{{ site.title | escape }}</title>
+  <meta name="description" content="{{ page.description | default: site.description | escape }}">
+  <link rel="canonical" href="{{ page.url | absolute_url }}">
+  <script>try{if(localStorage.getItem('theme')==='light')document.documentElement.dataset.theme='light'}catch(e){}</script>
+  <link rel="stylesheet" href="{{ '/assets/css/research-site.css' | relative_url }}">
+</head>
+<body>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="site-name" href="{{ '/' | relative_url }}">Sahil Dharod</a>
+      <nav aria-label="Main navigation">
+        <a href="{{ '/' | relative_url }}" {% if page.section == 'home' %}aria-current="page"{% endif %}>Home</a>
+        <a href="{{ '/research/' | relative_url }}" {% if page.section == 'research' %}aria-current="page"{% endif %}>Research</a>
+        <a href="{{ '/experience/' | relative_url }}" {% if page.section == 'experience' %}aria-current="page"{% endif %}>Experience</a>
+        <a href="{{ '/cv/' | relative_url }}" {% if page.section == 'cv' %}aria-current="page"{% endif %}>CV</a>
+      </nav>
+      <button class="theme-toggle" type="button" aria-label="Switch to light mode">Light mode</button>
+    </div>
+  </header>
+  <div class="site-shell">
+    <aside class="profile" aria-label="Profile">
+      <div class="portrait"><img src="{{ '/images/profile-display.webp' | relative_url }}" alt="Portrait of Sahil Dharod" width="600" height="673"></div>
+      <h2>Sahil Dharod</h2>
+      <p>MS in Machine Learning<br>Carnegie Mellon University</p>
+      <p class="location">Pittsburgh, PA, USA</p>
+      <ul class="profile-links">
+        <li><a href="mailto:{{ site.author.email }}">Email</a></li>
+        {% if site.author.googlescholar %}<li><a href="{{ site.author.googlescholar }}">Google Scholar</a></li>{% endif %}
+        <li><a href="https://github.com/{{ site.author.github }}">GitHub</a></li>
+        <li><a href="https://www.linkedin.com/in/{{ site.author.linkedin }}">LinkedIn</a></li>
+      </ul>
+    </aside>
+    <main id="main-content" class="content">{{ content }}</main>
+  </div>
+  <footer class="site-footer">© {{ site.time | date: '%Y' }} Sahil Dharod</footer>
+  <script>
+    (function(){var b=document.querySelector('.theme-toggle');function update(){var dark=document.documentElement.dataset.theme==='dark';b.textContent=dark?'Light mode':'Dark mode';b.setAttribute('aria-label',dark?'Switch to light mode':'Switch to dark mode')}update();b.addEventListener('click',function(){var next=document.documentElement.dataset.theme==='dark'?'light':'dark';document.documentElement.dataset.theme=next;try{localStorage.setItem('theme',next)}catch(e){}update()})}());
+  </script>
+</body>
+</html>

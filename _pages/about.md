@@ -1,18 +1,35 @@
 ---
+layout: research-site
 permalink: /
-title: ""
-author_profile: true
-redirect_from: 
-  - /about/
-  - /about.html
+title: Home
+section: home
+description: Sahil Dharod is an MS student in Machine Learning at Carnegie Mellon University researching multimodal foundation models and representation learning.
 ---
+# About me
 
-Hi everyone!, I'm Sahil, a final year student at IIT Bombay pursuing a B.Tech in Electrical Engineering along with a Minor in Artificial Intelligence and Data Science. I'm enthusiastic about machine learning, probability and statistics. Particularly, I'm interested in the fields of Natural Language Processing, Multimodal Learning and Reinforcement Learning.
+<div class="intro" markdown="1">
+Hi! I'm Sahil, currently pursuing an MS in Machine Learning at Carnegie Mellon University. Previously, I completed my B.Tech in Electrical Engineering with a minor in Artificial Intelligence and Data Science at IIT Bombay.
+</div>
 
-During my undergraduate studies, I worked under the guidance *[Prof. Preethi Jyothi](https://www.cse.iitb.ac.in/~pjyothi/)* on mitigating performance gaps in cross modal retreival using VLMs. We also developed a benchmark dataset to assess the generalization capabilities of VLMs. Our work was accepted at NeurIPS 2024 in the Datasets and Benchmarks Track.
+My research interests lie in multimodal foundation models, representation learning, and embodied intelligence. I'm particularly interested in developing models that can understand, reason about, and interact with the physical world.
 
-For my Bachelor's Thesis, I worked with *[Prof. Sharayu Moharir](https://sites.google.com/view/sharayu-homepage/home)* and derived bounds on the expected sample complexity of best arm identification in a grouped bandit scenario where each arm is constrained to have a mean above a threshold.
+Most recently, I worked at Mistral AI, where I contributed to the pretraining and post-training of vision-language models, focusing on document understanding, data curation, evaluation, and reinforcement learning.
 
- I spent my third year summer as an AI Intern at *[AWL, Inc](https://awl.co.jp/en/company/)*. where I built end to end pipelines to solve computer vision tasks with VLMs and optimizing detector models. Additionally, I've also served as a teaching assistant for the course MA108 (Differential Equations - I), mentoring 40 first year UG students by addressing their course related queries and conducting weekly tutorials.
+My previous research spans representation learning, generalization of vision-language models, and sequential decision-making.
 
-I love solving brain teasers and puzzles and I'm also exploring the field of quantitative analysis. I enjoy playing badminton and watching movies and TV shows.
+Outside of research, I enjoy traveling, playing badminton, solving brain teasers, and watching movies.
+
+## News
+
+<ul class="news-list">
+  <li><time>2026</time><span>Our paper <em>Beyond Eigenfunctions: Divergence Principal Functions for Representation Learning</em> was accepted at NeurIPS 2026.</span></li>
+  <li><time>2026</time><span>Worked on vision-language foundation models at Mistral AI.</span></li>
+  <li><time>2025</time><span>Graduated from IIT Bombay and began my MS in Machine Learning at Carnegie Mellon University.</span></li>
+  <li><time>Dec 2024</time><span>Presented WikiDO at NeurIPS 2024 in the Datasets and Benchmarks Track.</span></li>
+</ul>
+
+## Selected research
+
+{% include research-list.html %}
+
+<p class="view-all"><a href="{{ '/research/' | relative_url }}">View all research</a></p>

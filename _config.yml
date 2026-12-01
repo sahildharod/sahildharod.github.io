@@ -11,7 +11,7 @@ locale                   : "en-US"
 title                    : "Sahil Dharod"
 title_separator          : "-"
 name                     : &name "Sahil Dharod"
-description              : &description "personal description"
+description              : &description "Sahil Dharod is a machine learning researcher at Carnegie Mellon University working on multimodal foundation models and representation learning."
 url                      : https://sahildharod.github.io # the base hostname & protocol for your site e.g. "https://[your GitHub username].github.io"
 baseurl                  : "" # the subpath of your site, e.g. "/blog"
 repository               : "sahildharod/sahildharod.github.io"
@@ -24,8 +24,8 @@ author:
   avatar           : "profile-new.jpg"
   name             : "Sahil Dharod"
   pronouns         : "he/him"  
-  bio              : "B.Tech in EE @ IIT Bombay"
-  location         : "Mumbai, India"
+  bio              : "MS in Machine Learning @ Carnegie Mellon University"
+  location         : "Pittsburgh, PA, USA"
   # employer         : "Red Brick University"
   # uri              : # URL
   email            : "sahildharod28@gmail.com" 
@@ -58,7 +58,7 @@ author:
   keybase          : # Username
   instagram        : # Username
   lastfm           : # Username
-  linkedin         : sahil-dharod-23153b226
+  linkedin         : sahil-dharod
   mastodon         : # URL
   medium           : # URL
   pinterest        : # Username
@@ -89,7 +89,7 @@ publication_category:
 teaser                   :  # filename of teaser fallback teaser image placed in /images/, .e.g. "500x300.png"
 breadcrumbs              : false # true, false (default)
 words_per_minute         : 160
-future                   : true
+future                   : false
 read_more                : "disabled" # if enabled, adds "Read more" links to excerpts
 talkmap_link             : false #change to true to add link to talkmap on talks page
 comments:
